@@ -1,1 +1,1 @@
-
+ImpactLens AI is an AI-powered software repository monitoring and code change impact analysis platform. It monitors changes in a software repository, analyzes code dependencies, identifies potentially affected files and components, predicts change risks, and recommends relevant tests. It helps developers understand the impact of code changes, detect potential issues early, and improve software quality and maintenance.
